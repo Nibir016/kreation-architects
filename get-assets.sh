@@ -1,0 +1,30 @@
+#!/bin/sh
+mkdir -p assets && cd assets
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/ce4e424938175ccf.png' -o hero.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/b302a2771351f6fc.png' -o swatch.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/85038eb0b66d899a.png' -o s1.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/87925881b0270188.png' -o s2.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/5801eb0164ce3230.png' -o s3.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/30e3835eda025213.png' -o p1.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/5879e82521863d9d.png' -o p2.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/a57ba9a0e9057682.png' -o p3.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/3783dbec87046108.png' -o p4.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/277f0498c416de95.png' -o court.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/9075c9bf734f3c62.png' -o p5.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/9c853da4e9a41f06.png' -o p6.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/6fab76d2d4e9854c.png' -o p7.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/624c762dea6ad8ec.png' -o closing.png
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/00e76535f8bd0c86.svg' -o ar1.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/73af014be20bfc9f.svg' -o pin1.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/762c57abad03d371.svg' -o pin2.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/1dfcfc9d73a9822a.svg' -o trend.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/1ab7430d7b23e7ba.svg' -o sun.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/4d292476164c166e.svg' -o ar2.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/45b4fd3f94ab72a3.svg' -o prog1.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/b363b0bfafb7ce56.svg' -o prog2.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/4617c3f819222bb8.svg' -o env.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/c9383187b2d4f4f6.svg' -o ar3.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/03459b400e1cceba.svg' -o ig.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/c669a2fb3a27b46a.svg' -o tt.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/8a393152feb21169.svg' -o fb.svg
+curl -fL 'https://www.figma.com/api/mcp/asset/6ec7cce8-2829-48f0-afa7-3c3eeabe385f/2331979485637aea.svg' -o pin3.svg
